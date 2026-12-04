@@ -29,13 +29,11 @@ public class CalculatorTest {
 
     @Test
     void testDivisionByZero() {
-        assertThrows(ArithmeticException.class,
-                () -> Calculator.calculate(5, 0, "/"));
+        assertThrows(ArithmeticException.class, () -> Calculator.calculate(5, 0, "/"));
     }
 
     @Test
     void testUnknownOperator() {
-        assertThrows(IllegalArgumentException.class,
-                () -> Calculator.calculate(5, 3, "%"));
+        assertThrows(IllegalArgumentException.class, () -> Calculator.calculate(5, 3, "%"));
     }
 }
